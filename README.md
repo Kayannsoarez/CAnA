@@ -78,6 +78,53 @@ Nos grafos, `n` é a quantidade de vértices e `m` a de arestas.
 | [Redução de clique para cobertura](05_Complexidade_Computacional/04_CliqueReduction.cpp) | redução em O(n²) | Usar a solução de um problema para resolver outro |
 | [Caixeiro viajante](05_Complexidade_Computacional/05_TravelingSalesman.cpp) | O(n!) | Um problema NP-Difícil |
 
+## Exercícios
+
+Respostas das listas da disciplina que podem ser programadas. O resumo de cada questão está no começo do arquivo, com a explicação de por que funciona e o custo. As questões que são só de demonstração ficaram de fora.
+
+### Lista 1: corretude e divisão e conquista
+
+| Questão | O que faz |
+|---|---|
+| [Questão 2](06_Exercicios/Lista_1/Q02_BinarySearchTrace.cpp) | Simula o algoritmo passo a passo e explica por que ele funciona |
+| [Questão 3](06_Exercicios/Lista_1/Q03_RecursiveLinearSearch.cpp) | Busca linear recursiva |
+| [Questão 4](06_Exercicios/Lista_1/Q04_MaximumSubarray.cpp) | Trecho de soma máxima em O(n), conferindo a invariante a cada volta |
+| [Questão 5](06_Exercicios/Lista_1/Q05_IterativeBinarySearch.cpp) | Busca binária com laço |
+| [Questão 6](06_Exercicios/Lista_1/Q06_MedianOfTwoArrays.cpp) | Mediana de dois vetores ordenados em Θ(log n) |
+| [Questão 7](06_Exercicios/Lista_1/Q07_CountOccurrences.cpp) | Quantas vezes cada número aparece, em Θ(n log n) |
+| [Questão 8](06_Exercicios/Lista_1/Q08_MinHeapSort.cpp) | HeapSort com Heap mínima, e por que a máxima é melhor |
+
+### Lista 2: ordenação e busca
+
+| Questão | O que faz |
+|---|---|
+| [Questão 2](06_Exercicios/Lista_2/Q02_CountInversions.cpp) | Conta as inversões de um vetor em Θ(n log n) |
+| [Questão 3](06_Exercicios/Lista_2/Q03_ThreeWayPartition.cpp) | Separa em menores, iguais e maiores que o pivô, em O(n) |
+| [Questão 5](06_Exercicios/Lista_2/Q05_CountingSort.cpp) | Counting Sort com um só vetor auxiliar |
+| [Questão 6](06_Exercicios/Lista_2/Q06_RadixSort.cpp) | Radix Sort a partir do dígito menos significativo |
+| [Questão 8](06_Exercicios/Lista_2/Q08_AlternatingSearch.cpp) | Busca em O(log n) com ímpares crescentes e pares decrescentes |
+| [Questão 9](06_Exercicios/Lista_2/Q09_PopularElement.cpp) | Elemento que aparece em mais de um terço do vetor, em Θ(n) |
+| [Questão 10](06_Exercicios/Lista_2/Q10_AlmostSort.cpp) | Quase ordena números reais em O(n) |
+
+### Lista 3: programação dinâmica
+
+| Questão | O que faz |
+|---|---|
+| [Questão 1](06_Exercicios/Lista_3/Q01_RecurrenceP.cpp) | Compara recursão pura, tabela e memoização na mesma recorrência |
+| [Questão 2](06_Exercicios/Lista_3/Q02_DenseSubsequence.cpp) | Subsequência densa de menor soma |
+| [Questão 3](06_Exercicios/Lista_3/Q03_TextReconstruction.cpp) | Separa em palavras um texto sem espaços, em O(n²) |
+| [Questão 4](06_Exercicios/Lista_3/Q04_PalindromicSubsequence.cpp) | Maior subsequência palíndroma em O(n²) |
+| [Questão 5](06_Exercicios/Lista_3/Q05_Parenthesization.cpp) | Parênteses que dão o maior e o menor valor de uma expressão, em O(n³) |
+
+### Lista 4: algoritmos gulosos
+
+| Questão | O que faz |
+|---|---|
+| [Questão 1](06_Exercicios/Lista_4/Q01_BoxStack.cpp) | Ordem de empilhar caixas com o menor esforço |
+| [Questão 2](06_Exercicios/Lista_4/Q02_TennisTeams.cpp) | Duplas de tênis mais equilibradas |
+| [Questão 3](06_Exercicios/Lista_4/Q03_LibraryBooks.cpp) | Ordem de leitura que paga a menor taxa de atraso |
+| [Questão 4](06_Exercicios/Lista_4/Q04_TaskScheduling.cpp) | Ordem de tarefas com prazo que paga a menor multa |
+
 ## Como executar
 
 É preciso ter o `g++` instalado, com suporte a C++11 ou mais novo. Entre na pasta, compile e execute:
